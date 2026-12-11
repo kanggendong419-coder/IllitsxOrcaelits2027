@@ -356,9 +356,12 @@ body.intro-open{overflow:hidden}
 .aru-caret{margin-left:2px}
 
 /* ---------- navigasi: faculty + dropdown menu ---------- */
-.nav-faculty{font:700 15px/1 "Plus Jakarta Sans",sans-serif;color:#EAF4FB;padding:10px 14px;border-radius:999px;transition:background .2s,color .2s}
-.nav-faculty:hover{background:rgba(255,255,255,.12);color:var(--lime)}
-.nav-drop-btn{display:inline-flex;align-items:center;gap:4px;padding:8px 10px 8px 18px;border-radius:999px;background:var(--lime);color:var(--ink);border:2px solid var(--ink);box-shadow:0 3px 0 var(--ink);font:700 15px/1 "Plus Jakarta Sans",sans-serif;cursor:pointer}
+.nav-faculty,.nav-link{font:700 15px/1 "Plus Jakarta Sans",sans-serif;color:#EAF4FB;padding:10px 14px;border-radius:999px;transition:background .2s,color .2s}
+.nav-faculty:hover,.nav-link:hover{background:rgba(255,255,255,.12);color:var(--lime)}
+.nav-drop-btn{display:inline-flex;align-items:center;gap:4px;margin-left:6px;padding:8px 10px 8px 18px;border-radius:999px;background:var(--lime);color:var(--ink);border:2px solid var(--ink);box-shadow:0 3px 0 var(--ink);font:700 15px/1 "Plus Jakarta Sans",sans-serif;cursor:pointer;transition:translate .2s}
+.nav-drop-btn:hover{translate:0 -2px}
+.nav-quiz{display:inline-flex;align-items:center;padding:9px 18px;border-radius:999px;background:var(--lime);color:var(--ink);border:2px solid var(--ink);box-shadow:0 3px 0 var(--ink);font:700 15px/1 "Plus Jakarta Sans",sans-serif;transition:translate .2s}
+.nav-quiz:hover{translate:0 -2px}
 .nav-drop-btn .material-symbols-outlined{transition:transform .25s}
 .nav-drop-btn[aria-expanded="true"] .material-symbols-outlined{transform:rotate(180deg)}
 .nav-drop-panel{position:fixed;z-index:60;min-width:230px;display:flex;flex-direction:column;gap:4px;padding:10px;border-radius:20px;background:#1B4670;border:3px solid var(--line);box-shadow:0 6px 0 #0F2E4D,0 18px 30px -12px rgba(0,0,0,.6);pointer-events:auto;animation:dropIn .22s ease}
@@ -370,3 +373,6 @@ body.intro-open{overflow:hidden}
 .nav-drop-panel a.nav-drop-quiz .material-symbols-outlined{color:var(--ink)}
 @keyframes dropIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 @media (max-width:767px){.nav-drop-panel{display:none !important}}
+.site-header nav a.nav-quiz,.site-header nav a.nav-quiz:hover{color:var(--ink) !important}
+.nav-link,.nav-faculty{white-space:nowrap}
+@media (max-width:1023px){.nav-link{padding:10px 8px;font-size:14px}}
