@@ -194,7 +194,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     .philo-list p{margin:0;color:#B8C7E8;font-size:16px;line-height:1.6}
   </style>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap">
-  <link rel="stylesheet" href="theme.css?v=20261212">
+  <link rel="stylesheet" href="theme.css?v=20261212b">
 </head>
 <body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
   <!-- Intro sebelum masuk website -->
@@ -863,92 +863,119 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <!-- Get to Know Our Faculty -->
       <section id="fakultas" class="max-w-6xl mx-auto px-page-margin py-section">
-        <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance">Get to Know Our Faculty</h2>
-        <p class="font-body text-body-lg text-dark-on-surface-variant text-pretty mt-gutter-md max-w-prose">ITS memiliki delapan fakultas dengan beragam departemen. Ketuk salah satu kartu untuk melihat daftar departemennya.</p>
-        <div class="fac-grid mt-gutter-lg">
-          <details class="fac-card" style="--fc:var(--fc0)">
-            <summary>
-              <span class="fac-icon material-symbols-outlined" aria-hidden="true">science</span>
-              <span class="fac-abbr">FSAD</span>
-              <span class="fac-name">Fakultas Sains dan Analitika Data</span>
-              <span class="fac-desc">Ilmu dasar dan pengolahan data untuk memahami fenomena alam serta mendukung pengambilan keputusan.</span>
-              <span class="fac-more"><span>6 departemen</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></span>
-            </summary>
-            <ul class="fac-list"><li>Fisika</li><li>Matematika</li><li>Statistika</li><li>Kimia</li><li>Biologi</li><li>Aktuaria</li></ul>
-          </details>
-          <details class="fac-card" style="--fc:var(--fc1)">
-            <summary>
-              <span class="fac-icon material-symbols-outlined" aria-hidden="true">precision_manufacturing</span>
-              <span class="fac-abbr">FTIRS</span>
-              <span class="fac-name">Fakultas Teknologi Industri dan Rekayasa Sistem</span>
-              <span class="fac-desc">Rekayasa mesin, proses, material, dan sistem industri yang efisien serta berkelanjutan.</span>
-              <span class="fac-more"><span>7 departemen</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></span>
-            </summary>
-            <ul class="fac-list"><li>Teknik Mesin</li><li>Teknik Kimia</li><li>Teknik Fisika</li><li>Teknik Sistem dan Industri</li><li>Teknik Material dan Metalurgi</li><li>Teknik Pangan</li><li>Rekayasa Keselamatan Proses</li></ul>
-          </details>
-          <details class="fac-card" style="--fc:var(--fc2)">
-            <summary>
-              <span class="fac-icon material-symbols-outlined" aria-hidden="true">apartment</span>
-              <span class="fac-abbr">FTSPK</span>
-              <span class="fac-name">Fakultas Teknik Sipil, Perencanaan, dan Kebumian</span>
-              <span class="fac-desc">Perancangan infrastruktur, kawasan, dan lingkungan, serta kajian tentang bumi.</span>
-              <span class="fac-more"><span>6 departemen</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></span>
-            </summary>
-            <ul class="fac-list"><li>Teknik Sipil</li><li>Arsitektur</li><li>Teknik Lingkungan</li><li>Perencanaan Wilayah dan Kota</li><li>Teknik Geomatika</li><li>Teknik Geofisika</li></ul>
-          </details>
-          <details class="fac-card" style="--fc:var(--fc3)">
-            <summary>
-              <span class="fac-icon material-symbols-outlined" aria-hidden="true">directions_boat</span>
-              <span class="fac-abbr">FTK</span>
-              <span class="fac-name">Fakultas Teknologi Kelautan</span>
-              <span class="fac-desc">Teknologi perkapalan, bangunan lepas pantai, dan transportasi laut untuk negara maritim.</span>
-              <span class="fac-more"><span>4 departemen</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></span>
-            </summary>
-            <ul class="fac-list"><li>Teknik Perkapalan</li><li>Teknik Sistem Perkapalan</li><li>Teknik Kelautan</li><li>Teknik Transportasi Laut</li></ul>
-          </details>
-          <details class="fac-card" style="--fc:var(--fc0)">
-            <summary>
-              <span class="fac-icon material-symbols-outlined" aria-hidden="true">memory</span>
-              <span class="fac-abbr">FTEIC</span>
-              <span class="fac-name">Fakultas Teknologi Elektro dan Informatika Cerdas</span>
-              <span class="fac-desc">Kelistrikan, elektronika, komputasi, dan sistem informasi untuk era digital.</span>
-              <span class="fac-more"><span>6 departemen</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></span>
-            </summary>
-            <ul class="fac-list"><li>Teknik Elektro</li><li>Teknik Biomedik</li><li>Teknik Komputer</li><li>Teknik Informatika</li><li>Sistem Informasi</li><li>Teknologi Informasi</li></ul>
-          </details>
-          <details class="fac-card" style="--fc:var(--fc1)">
-            <summary>
-              <span class="fac-icon material-symbols-outlined" aria-hidden="true">palette</span>
-              <span class="fac-abbr">FDKBD</span>
-              <span class="fac-name">Fakultas Desain Kreatif dan Bisnis Digital</span>
-              <span class="fac-desc">Perpaduan desain, kreativitas, dan bisnis untuk menjawab kebutuhan industri kreatif.</span>
-              <span class="fac-more"><span>5 departemen</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></span>
-            </summary>
-            <ul class="fac-list"><li>Desain Produk Industri</li><li>Desain Interior</li><li>Desain Komunikasi Visual</li><li>Manajemen Bisnis</li><li>Studi Pembangunan</li></ul>
-          </details>
-          <details class="fac-card" style="--fc:var(--fc2)">
-            <summary>
-              <span class="fac-icon material-symbols-outlined" aria-hidden="true">construction</span>
-              <span class="fac-abbr">FV</span>
-              <span class="fac-name">Fakultas Vokasi</span>
-              <span class="fac-desc">Pendidikan terapan yang menyiapkan tenaga ahli siap kerja di bidang teknik dan bisnis.</span>
-              <span class="fac-more"><span>6 departemen</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></span>
-            </summary>
-            <ul class="fac-list"><li>Teknik Infrastruktur Sipil</li><li>Teknik Mesin Industri</li><li>Teknik Elektro Otomasi</li><li>Teknik Kimia Industri</li><li>Teknik Instrumentasi</li><li>Statistika Bisnis</li></ul>
-          </details>
-          <details class="fac-card" style="--fc:var(--fc3)">
-            <summary>
-              <span class="fac-icon material-symbols-outlined" aria-hidden="true">stethoscope</span>
-              <span class="fac-abbr">FKK</span>
-              <span class="fac-name">Fakultas Kedokteran dan Kesehatan</span>
-              <span class="fac-desc">Pendidikan kedokteran yang dipadukan dengan pemanfaatan teknologi di bidang kesehatan.</span>
-              <span class="fac-more"><span>3 program studi</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></span>
-            </summary>
-            <ul class="fac-list"><li>Kedokteran</li><li>Pendidikan Profesi Dokter</li><li>Teknologi Kedokteran</li></ul>
-          </details>
-        </div>
-        <p class="fac-foot">Selain delapan fakultas tersebut, ITS juga memiliki Sekolah Interdisiplin Manajemen dan Teknologi. Sumber: <a href="https://www.its.ac.id/fakultas" target="_blank" rel="noopener">its.ac.id</a></p>
-      </section>
+<h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-dark-on-surface text-balance">Get to Know Our Faculty</h2>
+<p class="font-body text-body-lg text-dark-on-surface-variant text-pretty mt-gutter-md max-w-prose">ITS memiliki delapan fakultas jenjang sarjana dengan beragam program studi. Ketuk kartu fakultas untuk melihat daftar program studinya, lalu pilih salah satu program studi untuk membaca penjelasan singkat, mata pelajaran pendukung, dan prospek kerjanya.</p>
+<div class="fac-grid mt-gutter-lg">
+<details class="fac-card" style="--fc:var(--fc0)">
+<summary>
+<span class="fac-icon material-symbols-outlined" aria-hidden="true">science</span>
+<span class="fac-nick">SCIENTICS</span>
+<span class="fac-abbr">FSAD</span>
+<span class="fac-name">Fakultas Sains dan Analitika Data</span>
+<span class="fac-desc">Ilmu dasar dan analitika data untuk memahami fenomena alam serta mendukung pengambilan keputusan.</span>
+<span class="fac-more"><span>9 program studi</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></span>
+</summary>
+<ul class="fac-list"><li><button type="button" class="prodi-btn" data-f="0" data-p="0"><span>Fisika</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="0" data-p="1"><span>Matematika</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="0" data-p="2"><span>Statistika</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="0" data-p="3"><span>Sains Data</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="0" data-p="4"><span>Kimia</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="0" data-p="5"><span>Sains Analitik dan Instrumentasi Kimia</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="0" data-p="6"><span>Biologi</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="0" data-p="7"><span>Bioteknologi</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="0" data-p="8"><span>Aktuaria</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li></ul>
+</details>
+<details class="fac-card" style="--fc:var(--fc1)">
+<summary>
+<span class="fac-icon material-symbols-outlined" aria-hidden="true">precision_manufacturing</span>
+<span class="fac-nick">INDSYS</span>
+<span class="fac-abbr">FTIRS</span>
+<span class="fac-name">Fakultas Teknologi Industri dan Rekayasa Sistem</span>
+<span class="fac-desc">Rekayasa mesin, proses, material, dan sistem industri yang efisien serta berkelanjutan.</span>
+<span class="fac-more"><span>7 program studi</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></span>
+</summary>
+<ul class="fac-list"><li><button type="button" class="prodi-btn" data-f="1" data-p="0"><span>Teknik Mesin</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="1" data-p="1"><span>Rekayasa Keselamatan Proses</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="1" data-p="2"><span>Teknik Kimia</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="1" data-p="3"><span>Teknik Pangan</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="1" data-p="4"><span>Teknik Fisika</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="1" data-p="5"><span>Teknik Sistem dan Industri</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="1" data-p="6"><span>Teknik Material dan Metalurgi</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li></ul>
+</details>
+<details class="fac-card" style="--fc:var(--fc2)">
+<summary>
+<span class="fac-icon material-symbols-outlined" aria-hidden="true">apartment</span>
+<span class="fac-nick">CIVPLAN</span>
+<span class="fac-abbr">FTSPK</span>
+<span class="fac-name">Fakultas Teknik Sipil Perencanaan dan Kebumian</span>
+<span class="fac-desc">Perancangan infrastruktur, kawasan, dan lingkungan, serta kajian tentang bumi.</span>
+<span class="fac-more"><span>7 program studi</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></span>
+</summary>
+<ul class="fac-list"><li><button type="button" class="prodi-btn" data-f="2" data-p="0"><span>Teknik Sipil</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="2" data-p="1"><span>Arsitektur</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="2" data-p="2"><span>Teknik Lingkungan</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="2" data-p="3"><span>Perencanaan Wilayah dan Kota</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="2" data-p="4"><span>Teknik Geofisika</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="2" data-p="5"><span>Teknik Geomatika</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="2" data-p="6"><span>Teknik Pertambangan</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li></ul>
+</details>
+<details class="fac-card" style="--fc:var(--fc3)">
+<summary>
+<span class="fac-icon material-symbols-outlined" aria-hidden="true">directions_boat</span>
+<span class="fac-nick">MARTECH</span>
+<span class="fac-abbr">FTK</span>
+<span class="fac-name">Fakultas Teknologi Kelautan</span>
+<span class="fac-desc">Teknologi perkapalan, bangunan laut, dan transportasi laut untuk negara maritim.</span>
+<span class="fac-more"><span>5 program studi</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></span>
+</summary>
+<ul class="fac-list"><li><button type="button" class="prodi-btn" data-f="3" data-p="0"><span>Teknik Perkapalan</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="3" data-p="1"><span>Teknik Sistem Perkapalan</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="3" data-p="2"><span>Teknik Kelautan</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="3" data-p="3"><span>Teknik Lepas Pantai</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="3" data-p="4"><span>Teknik Transportasi Laut</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li></ul>
+</details>
+<details class="fac-card" style="--fc:var(--fc0)">
+<summary>
+<span class="fac-icon material-symbols-outlined" aria-hidden="true">memory</span>
+<span class="fac-nick">ELECTICS</span>
+<span class="fac-abbr">FTEIC</span>
+<span class="fac-name">Fakultas Teknologi Elektro dan Informatika Cerdas</span>
+<span class="fac-desc">Kelistrikan, elektronika, komputasi, kecerdasan artifisial, dan sistem informasi untuk era digital.</span>
+<span class="fac-more"><span>10 program studi</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></span>
+</summary>
+<ul class="fac-list"><li><button type="button" class="prodi-btn" data-f="4" data-p="0"><span>Teknik Elektro</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="4" data-p="1"><span>Teknik Telekomunikasi</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="4" data-p="2"><span>Teknik Biomedik</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="4" data-p="3"><span>Teknik Komputer</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="4" data-p="4"><span>Teknik Informatika</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="4" data-p="5"><span>Rekayasa Kecerdasan Artifisial</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="4" data-p="6"><span>Rekayasa Perangkat Lunak</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="4" data-p="7"><span>Sistem Informasi</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="4" data-p="8"><span>Inovasi Digital</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="4" data-p="9"><span>Teknologi Informasi</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li></ul>
+</details>
+<details class="fac-card" style="--fc:var(--fc1)">
+<summary>
+<span class="fac-icon material-symbols-outlined" aria-hidden="true">palette</span>
+<span class="fac-nick">CREABIZ</span>
+<span class="fac-abbr">FDKBD</span>
+<span class="fac-name">Fakultas Desain Kreatif dan Bisnis Digital</span>
+<span class="fac-desc">Perpaduan desain, kreativitas, komunikasi, dan bisnis untuk industri kreatif dan ekonomi digital.</span>
+<span class="fac-more"><span>7 program studi</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></span>
+</summary>
+<ul class="fac-list"><li><button type="button" class="prodi-btn" data-f="5" data-p="0"><span>Desain Produk</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="5" data-p="1"><span>Desain Interior</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="5" data-p="2"><span>Desain Komunikasi Visual</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="5" data-p="3"><span>Manajemen Bisnis</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="5" data-p="4"><span>Bisnis Digital</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="5" data-p="5"><span>Studi Pembangunan</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="5" data-p="6"><span>Sains Komunikasi</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li></ul>
+</details>
+<details class="fac-card" style="--fc:var(--fc2)">
+<summary>
+<span class="fac-icon material-symbols-outlined" aria-hidden="true">construction</span>
+<span class="fac-nick">VOCATION</span>
+<span class="fac-abbr">FV</span>
+<span class="fac-name">Fakultas Vokasi</span>
+<span class="fac-desc">Pendidikan sarjana terapan (D4) yang menyiapkan tenaga ahli siap kerja di bidang teknik dan bisnis.</span>
+<span class="fac-more"><span>9 program studi</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></span>
+</summary>
+<ul class="fac-list"><li><button type="button" class="prodi-btn" data-f="6" data-p="0"><span>Teknik Infrastruktur Sipil</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="6" data-p="1"><span>Teknologi Rekayasa Konstruksi Bangunan Air</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="6" data-p="2"><span>Teknologi Rekayasa Manufaktur</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="6" data-p="3"><span>Teknologi Rekayasa Konversi Energi</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="6" data-p="4"><span>Teknologi Rekayasa Otomasi</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="6" data-p="5"><span>Teknik Kimia Industri</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="6" data-p="6"><span>Teknik Instrumentasi</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="6" data-p="7"><span>Statistika Bisnis</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="6" data-p="8"><span>Analitika Logistik Terapan</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li></ul>
+</details>
+<details class="fac-card" style="--fc:var(--fc3)">
+<summary>
+<span class="fac-icon material-symbols-outlined" aria-hidden="true">stethoscope</span>
+<span class="fac-nick">MEDICS</span>
+<span class="fac-abbr">FKK</span>
+<span class="fac-name">Fakultas Kedokteran dan Kesehatan</span>
+<span class="fac-desc">Pendidikan kedokteran dan teknologi kesehatan yang dipadukan dengan keunggulan teknologi ITS.</span>
+<span class="fac-more"><span>2 program studi</span><span class="material-symbols-outlined" aria-hidden="true">expand_more</span></span>
+</summary>
+<ul class="fac-list"><li><button type="button" class="prodi-btn" data-f="7" data-p="0"><span>Kedokteran</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li><li><button type="button" class="prodi-btn" data-f="7" data-p="1"><span>Teknologi Kedokteran</span><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></button></li></ul>
+</details>
+</div>
+<p class="fac-foot">Selain delapan fakultas tersebut, ITS juga memiliki Sekolah Interdisiplin Manajemen dan Teknologi (SIMT). Sumber: <a href="https://www.its.ac.id/fakultas" target="_blank" rel="noopener">its.ac.id</a> dan materi Visit ILITS 2027.</p>
+<dialog id="prodi-modal" class="prodi-modal" aria-labelledby="pm-title">
+<div class="pm-wave" aria-hidden="true"></div>
+<button type="button" class="pm-close" id="pm-close" aria-label="Tutup"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
+<div class="pm-body">
+<p class="pm-fac" id="pm-fac"></p>
+<h3 class="pm-title" id="pm-title"></h3>
+<p class="pm-dept" id="pm-dept" hidden></p>
+<p class="pm-desc" id="pm-desc"></p>
+<div class="pm-grid">
+<div><h4>Mata pelajaran pendukung</h4><ul class="pm-chips" id="pm-mapel"></ul></div>
+<div><h4>Prospek kerja</h4><ul class="pm-list" id="pm-prospek"></ul></div>
+</div>
+<div class="pm-foot">
+<span class="pm-akr"><span class="material-symbols-outlined" aria-hidden="true">verified</span><span id="pm-akr"></span></span>
+<a class="pm-ig" id="pm-ig" target="_blank" rel="noopener"></a>
+</div>
+</div>
+</dialog>
+<script type="application/json" id="prodi-data">[{"nick": "SCIENTICS", "abbr": "FSAD", "name": "Fakultas Sains dan Analitika Data", "prodi": [{"n": "Fisika", "d": "Departemen Fisika ITS mempelajari hukum dasar pengendali alam semesta dan penerapannya dalam teknologi untuk meningkatkan kesejahteraan umat manusia. Mahasiswa diajak mengembangkan kemampuan matematis, analisis, eksperimen di laboratorium, serta mengomunikasikan penelitian ilmiah secara tertulis.", "m": ["Fisika", "Matematika", "Kimia"], "p": ["Insinyur", "Ilmuwan dan peneliti", "Akademisi", "R&D Engineer"], "a": "Unggul (LAMSAMA), ASIIN, AUN-QA", "ig": "its_fisika"}, {"n": "Matematika", "d": "Departemen Matematika ITS mengembangkan ilmu matematika, komputasi, dan penerapannya untuk mendukung sains serta teknologi, terutama pada bidang industri, energi, kelautan, finansial, dan teknologi informasi dengan wawasan lingkungan.", "m": ["Matematika"], "p": ["Perbankan dan keuangan", "Data Analyst", "Aktuaris", "Programmer"], "a": "A (BAN-PT), ASIIN", "ig": "its_matematika"}, {"n": "Statistika", "d": "Departemen Statistika ITS mengembangkan statistika dan penerapannya di berbagai bidang, khususnya industri dan bisnis, komputasi, ekonomi finansial dan aktuaria, sosial dan kependudukan, serta lingkungan dan kesehatan.", "m": ["Matematika", "Biologi"], "p": ["Konsultan Riset", "Data Analyst", "Quality Assurance"], "a": "Unggul (LAMSAMA), ASIIN", "ig": "its_statistics"}, {"n": "Sains Data", "dept": "Statistika", "d": "Program sarjana di bawah Departemen Statistika ITS yang berfokus pada pengembangan sains data berbasis machine learning dan keilmuan statistika bertaraf internasional.", "m": ["Matematika"], "p": ["Data Scientist", "Business Intelligence Analyst", "Data Analyst", "Data Engineer"], "a": "Baik (LAM INFOKOM)", "ig": "its_statistics"}, {"n": "Kimia", "d": "Kimia mempelajari struktur dan sifat senyawa kimia serta material dengan dasar sains, termasuk mekanisme molekuler yang mendasari aktivitas pada organisme hidup.", "m": ["Kimia", "Matematika"], "p": ["Lembaga penelitian", "Lembaga pendidikan", "Perminyakan dan pertambangan"], "a": "Unggul (LAMSAMA)", "ig": "kimia_its"}, {"n": "Sains Analitik dan Instrumentasi Kimia", "d": "Hasil pengembangan dari bidang keahlian kimia analitik di Departemen Kimia. Program studi ini mempelajari analisis data dan instrumentasi kimia.", "m": ["Kimia", "Matematika"], "p": ["Scientist", "Entrepreneur", "Consultant"], "a": "Baik (BAN-PT)", "ig": "kimia_its"}, {"n": "Biologi", "d": "Biologi berfokus pada eksplorasi dan investigasi kehidupan, dari molekul tunggal hingga interaksi makhluk hidup dengan lingkungannya, termasuk aplikasi biosains dan bioteknologi.", "m": ["Biologi", "Kimia", "Matematika", "Fisika"], "p": ["Bidang pangan", "Dinas Lingkungan Hidup", "Quality Control", "Konsultan"], "a": "Unggul (LAMSAMA)", "ig": "biologi_its"}, {"n": "Bioteknologi", "d": "Menggabungkan biologi, sains dasar, dan teknologi rekayasa untuk mengolah makhluk hidup menjadi produk baru yang bermanfaat, meliputi rekayasa genetika, bioteknologi industri, nanobioteknologi, dan kultur sel.", "m": ["Biologi", "Kimia", "Matematika", "Fisika"], "p": ["Bidang pangan dan medis", "Akademisi", "Entrepreneur"], "a": "Baik (LAMSAMA)", "ig": "bioteknologi_its"}, {"n": "Aktuaria", "d": "Departemen Aktuaria ITS mempelajari pengelolaan risiko keuangan di masa mendatang melalui kombinasi ilmu peluang, matematika, statistika, keuangan, dan pemrograman komputer.", "m": ["Matematika"], "p": ["Aktuaris", "Auditor", "Ekonom", "Financial Analyst"], "a": "Unggul (LAMSAMA)", "ig": "its_aktuaria"}]}, {"nick": "INDSYS", "abbr": "FTIRS", "name": "Fakultas Teknologi Industri dan Rekayasa Sistem", "prodi": [{"n": "Teknik Mesin", "d": "Teknik Mesin mempelajari prinsip fisika yang diterapkan pada analisis, desain, manufaktur, dan pemeliharaan mesin, mulai dari konversi energi, desain, manufaktur, hingga metalurgi.", "m": ["Matematika", "Fisika", "Kimia"], "p": ["Supervisor teknik", "Insinyur proyek", "Technopreneur"], "a": "Unggul (LAM Teknik), IABEE", "ig": "teknikmesin_its"}, {"n": "Rekayasa Keselamatan Proses", "d": "Berfokus pada pengelolaan dan pencegahan kecelakaan di industri berisiko tinggi, mencakup proses, instrumentasi, mesin, manusia dan lingkungan, material, serta fasilitas konstruksi untuk merancang industri yang aman.", "m": ["Matematika", "Fisika", "Kimia"], "p": ["Safety Engineer", "Safety Consultant", "Pengawas dan Penguji K3"], "a": "Baik (LAM Teknik)", "ig": "processsafety.eng"}, {"n": "Teknik Kimia", "d": "Teknik Kimia mempelajari perancangan dan pengoperasian pabrik, peralatan, serta pengolahan bahan baku mentah menjadi barang bernilai ekonomi lebih tinggi.", "m": ["Matematika", "Kimia", "Fisika"], "p": ["Pertambangan dan perminyakan", "Quality Control", "Petrokimia dan lembaga riset"], "a": "Unggul (LAM Teknik), IABEE", "ig": "its_teknikkimia"}, {"n": "Teknik Pangan", "d": "Teknik Pangan ITS berfokus pada desain proses pangan untuk menjawab permasalahan pangan nasional, mulai dari bahan baku hingga kualitas produk.", "m": ["Matematika", "Biologi", "Kimia", "Fisika"], "p": ["Pengembangan produk pangan baru", "Pengembangan proses produksi pangan", "Nutrisi dan kesehatan"], "a": "Baik (LAM Teknik)", "ig": "its_teknikkimia"}, {"n": "Teknik Fisika", "d": "Memadukan konsep rekayasa dengan penguasaan ilmu fisika dan matematika yang kuat untuk menghasilkan aplikasi yang kreatif dan inovatif.", "m": ["Fisika", "Matematika"], "p": ["Minyak dan gas", "EPCC", "Manufaktur"], "a": "Unggul (LAM Teknik), IABEE", "ig": "its_teknikfisika"}, {"n": "Teknik Sistem dan Industri", "d": "Mempelajari cara merancang, mengelola, dan menerapkan seluruh elemen industri dari awal hingga akhir, tidak hanya manufaktur tetapi juga jasa, pemerintahan, dan lainnya.", "m": ["Matematika", "Fisika", "Ekonomi"], "p": ["Data Science industri", "Konsultan", "HR Management"], "a": "Unggul (LAM Teknik), ABET", "ig": "its_tsindustri"}, {"n": "Teknik Material dan Metalurgi", "d": "Menggali hubungan antara struktur, proses, dan performa material untuk membuat material sintetis dan mengembangkan material baru.", "m": ["Matematika", "Fisika", "Kimia"], "p": ["Computational Modelling", "Analisis NDT", "Welding Engineer"], "a": "Unggul (LAM Teknik), IABEE", "ig": "hmmt_its"}]}, {"nick": "CIVPLAN", "abbr": "FTSPK", "name": "Fakultas Teknik Sipil Perencanaan dan Kebumian", "prodi": [{"n": "Teknik Sipil", "d": "Departemen Teknik Sipil ITS mengusung visi menjadi pusat rujukan bidang teknik sipil di Indonesia yang inovatif dan bereputasi internasional, dengan enam bidang keahlian yang dapat dipilih sesuai minat.", "m": ["Fisika", "Matematika", "Logika"], "p": ["Building Control Surveyor", "CAD Technician", "Consulting Civil Engineer"], "a": "Unggul (LAM Teknik), IABEE", "ig": "its_sipil"}, {"n": "Arsitektur", "d": "Menyiapkan mahasiswa membangun infrastruktur terbaik, dengan pilihan bidang perancangan kota, teori, sejarah dan kritik arsitektur, sains arsitektur dan teknologi, serta perumahan dan permukiman.", "m": ["Fisika", "Matematika", "Seni Budaya"], "p": ["Konsultan arsitektur", "Arsitek dan drafter", "Kontraktor"], "a": "A (BAN-PT), ASIIN", "ig": "its_arch.official"}, {"n": "Teknik Lingkungan", "d": "Mempelajari rekayasa dan manajemen lingkungan, seperti penyediaan dan pengolahan air minum, pengelolaan limbah B3, dan Analisis Mengenai Dampak Lingkungan (AMDAL).", "m": ["Fisika", "Biologi", "Kimia"], "p": ["Industri manufaktur", "Pengendali kualitas lingkungan", "Pertambangan dan energi"], "a": "Unggul (LAM Teknik), IABEE", "ig": "enviroits"}, {"n": "Perencanaan Wilayah dan Kota", "d": "Mencetak lulusan yang mampu merencanakan dan memperbaiki wilayah perkotaan, pedesaan, pesisir, dan laut di Indonesia.", "m": ["Matematika", "Ekonomi", "Geografi", "Sosiologi"], "p": ["Instansi pemerintahan", "Konsultan", "Pengembangan komunitas"], "a": "Unggul (BAN-PT), ASIIN", "ig": "its_urplan"}, {"n": "Teknik Geofisika", "d": "Bagian dari ilmu kebumian yang mempelajari fenomena di bawah permukaan tanah dan aktivitas vulkanik dengan prinsip fisika, matematika, dan geologi, didukung instrumentasi dan komputasi.", "m": ["Fisika", "Matematika", "Kimia"], "p": ["Minyak dan gas bumi", "Panas bumi (geothermal)", "Pertambangan"], "a": "Unggul (LAM Teknik), IABEE", "ig": "its_teknikgeofisika"}, {"n": "Teknik Geomatika", "d": "Mengembangkan ilmu dan teknologi survei pemetaan untuk industri informasi geospasial dan pengelolaan sumber daya alam, dengan bidang minat geodesi, geomatika, pertanahan, dan hidrografi.", "m": ["Fisika", "Matematika", "Kimia"], "p": ["Land Surveyor", "Ahli GIS", "Surveyor hidrografi"], "a": "Unggul (LAM Teknik), IABEE", "ig": "its_geomatics"}, {"n": "Teknik Pertambangan", "d": "Mempelajari teknik dan metode eksplorasi serta eksploitasi sumber daya mineral dan energi dari bumi secara efisien dan aman.", "m": ["Matematika", "Fisika", "Kimia"], "p": ["Perusahaan tambang", "Industri pengolahan dan pemurnian (smelter)", "Konsultan dan jasa pertambangan"], "a": "Baik (LAM Teknik)", "ig": "its_pertambangan"}]}, {"nick": "MARTECH", "abbr": "FTK", "name": "Fakultas Teknologi Kelautan", "prodi": [{"n": "Teknik Perkapalan", "d": "Pelopor pengembangan ilmu kemaritiman di Indonesia dan Asia Tenggara. Mahasiswa mempelajari desain dan pembangunan kapal, pengembangan sistem transportasi, hingga operasi bisnis armada laut.", "m": ["Matematika", "Fisika", "Kimia"], "p": ["Naval Architect", "Marine Engineer", "QA/QC Engineer"], "a": "Unggul (LAM Teknik), IABEE", "ig": "its_teknikperkapalan"}, {"n": "Teknik Sistem Perkapalan", "d": "Mempelajari perancangan instalasi, manajemen, serta perawatan dan perbaikan berbagai sistem di kapal dan bangunan lepas pantai.", "m": ["Matematika", "Fisika", "Kimia"], "p": ["Kelistrikan kapal dan otomasi", "Mesin fluida dan sistem", "Keandalan dan keselamatan sistem"], "a": "Unggul (LAM Teknik), IABEE", "ig": "its_siskal"}, {"n": "Teknik Kelautan", "d": "Mempelajari ilmu rekayasa laut serta desain, konstruksi, dan pemeliharaan struktur pantai dan laut.", "m": ["Fisika", "Matematika", "Kimia"], "p": ["Structure Engineer", "Field Engineer", "Konsultan bangunan laut"], "a": "Unggul (LAM Teknik), IABEE", "ig": "its_teknikkelautan"}, {"n": "Teknik Lepas Pantai", "d": "Berkonsentrasi pada bangunan penunjang eksplorasi minyak dan gas, pondasi bangunan di dasar laut, jaringan sumber minyak di tengah laut, serta ekonomi rekayasa.", "m": ["Fisika", "Matematika"], "p": ["Project Management", "Konsultan offshore dan laut dalam"], "a": "Baik (BAN-PT)", "ig": "tlp_its"}, {"n": "Teknik Transportasi Laut", "d": "Mempelajari teori ekonomi, manajemen, optimasi, perencanaan jaringan dan armada kapal, serta perkembangan teknologi rekayasa transportasi laut.", "m": ["Fisika", "Matematika", "Ekonomi"], "p": ["Structure Engineer", "Field Engineer", "Konsultan bangunan laut"], "a": "Unggul (LAM Teknik)", "ig": "its_seatrans"}]}, {"nick": "ELECTICS", "abbr": "FTEIC", "name": "Fakultas Teknologi Elektro dan Informatika Cerdas", "prodi": [{"n": "Teknik Elektro", "d": "Mempelajari aplikasi kelistrikan, elektronika, dan elektromagnet untuk mengembangkan teknologi baru di bidang kedokteran, energi, dan lingkungan.", "m": ["Matematika", "Fisika", "Kimia"], "p": ["Electrical Power Engineer", "Telecommunication & Network Engineer", "Embedded System & Hardware Engineer"], "a": "Unggul (LAM Teknik), ASIIN, AUN-QA", "ig": "elektro_its"}, {"n": "Teknik Telekomunikasi", "dept": "Teknik Elektro", "d": "Berada di bawah Departemen Teknik Elektro dan berfokus pada pengolahan sinyal, sistem dan layanan telekomunikasi, jaringan kabel dan nirkabel, keamanan komunikasi, hingga desain perangkat ICT.", "m": ["Matematika", "Fisika", "Kimia"], "p": ["Network & Internet Engineer", "Wireless Communication & RF Engineer", "Telecommunication Project Manager"], "a": "Baik Sekali (LAM Teknik)", "ig": "telecom_its"}, {"n": "Teknik Biomedik", "d": "Menggabungkan ilmu teknik dengan kedokteran untuk merancang peralatan medis, teknologi deteksi, pengolahan sinyal dan citra biomedika, hingga kecerdasan buatan untuk membantu diagnosis.", "m": ["Fisika", "Biologi"], "p": ["Biomedical & Clinical Engineer", "Medical Equipment Specialist", "Peneliti dan akademisi"], "a": "Unggul (LAM Teknik), ASIIN", "ig": "teknikbiomedikits"}, {"n": "Teknik Komputer", "d": "Memadukan ilmu komputer dengan teknik elektro, berfokus pada desain, konstruksi, implementasi, dan pemeliharaan perangkat lunak dan perangkat keras sistem komputasi modern.", "m": ["Matematika tingkat lanjut", "Fisika", "Informatika"], "p": ["Industri embedded dan firmware", "Industri IoT", "Industri ICT"], "a": "Unggul (LAM INFOKOM), ASIIN", "ig": "its_computer.engineering"}, {"n": "Teknik Informatika", "d": "Mempelajari pemrosesan informasi dan rekayasa sistem, termasuk interaksi manusia dan komputer, pengembangan antarmuka, teknologi, dan sistem.", "m": ["Matematika tingkat lanjut", "Fisika"], "p": ["Software Engineer", "System Developer", "Web Developer"], "a": "Unggul (LAM INFOKOM), ASIIN", "ig": "its_informatics"}, {"n": "Rekayasa Kecerdasan Artifisial", "d": "Mengembangkan keilmuan ilmu komputer, khususnya kecerdasan artifisial, untuk menciptakan sistem yang mampu meniru kemampuan manusia.", "m": ["Matematika tingkat lanjut"], "p": ["AI/Machine Learning Engineer", "Data Intelligence Analyst", "Extended Reality Developer"], "a": "Baik Sekali (LAM INFOKOM)", "ig": "its_informatics"}, {"n": "Rekayasa Perangkat Lunak", "d": "Berfokus pada desain, pengembangan, pengujian, manajemen proyek, dan pemeliharaan perangkat lunak, termasuk DevOps, dengan kurikulum berbasis praktik industri.", "m": ["Matematika tingkat lanjut"], "p": ["Front-End dan Back-End Developer", "DevOps Engineer", "Software Quality Assurance"], "a": "Baik Sekali (LAM INFOKOM)", "ig": "its_informatics"}, {"n": "Sistem Informasi", "d": "Mempelajari pengembangan dan manajemen sistem informasi, pemodelan proses bisnis, serta integrasi sistem informasi dari sudut pandang bisnis dan manajemen.", "m": ["Matematika tingkat lanjut", "Bahasa Inggris"], "p": ["Information and Data Engineer", "Systems Analyst", "Business Analyst"], "a": "Unggul (LAM INFOKOM), ASIIN", "ig": "its_sisteminformasi"}, {"n": "Inovasi Digital", "d": "Program sarjana multidisiplin pertama di ITS yang berfokus pada penciptaan, distribusi, dan komersialisasi produk digital.", "m": ["Matematika tingkat lanjut", "Bahasa Inggris"], "p": ["Product Manager", "Startup Founder", "AI Product Builder"], "a": "Baik (BAN-PT)", "ig": "indig_its"}, {"n": "Teknologi Informasi", "d": "Berkompetensi utama pada keamanan siber, Internet of Things (IoT), dan smart city, dengan fokus pada perencanaan serta pengelolaan infrastruktur teknologi informasi yang aman.", "m": ["Matematika tingkat lanjut"], "p": ["System Analyst", "Network Administrator", "IT Consultant"], "a": "Unggul (LAM INFOKOM)", "ig": "its_teknologi_informasi"}]}, {"nick": "CREABIZ", "abbr": "FDKBD", "name": "Fakultas Desain Kreatif dan Bisnis Digital", "prodi": [{"n": "Desain Produk", "d": "Menekuni desain untuk dunia industri, membimbing mahasiswa merancang produk dengan memanfaatkan kreativitas dan pengetahuan. Pendaftar wajib melampirkan portofolio.", "m": ["Ilmu sosial dan saintifik", "Seni Rupa", "Matematika"], "p": ["Desainer peralatan khusus", "Konsultan desain", "Industri kreatif"], "a": "BAN-PT, FIBAA", "ig": "its_despro"}, {"n": "Desain Interior", "d": "Mempelajari perancangan dan penataan ruang dalam dengan memperhatikan estetika, fungsi, kenyamanan, dan kebutuhan pengguna. Pendaftar wajib melampirkan portofolio.", "m": ["Matematika", "Fisika", "Seni Rupa", "Bahasa Inggris"], "p": ["Interior Designer", "Peneliti lingkungan binaan", "Bisnis properti"], "a": "A (BAN-PT), FIBAA", "ig": "its_desaininterior"}, {"n": "Desain Komunikasi Visual", "d": "Mengembangkan kompetensi desain berbasis riset, teknologi, dan konteks sosial budaya untuk menghasilkan solusi komunikasi visual yang strategis dan inovatif. Pendaftar wajib melampirkan portofolio.", "m": ["Matematika", "Bahasa Indonesia", "Seni Rupa", "Ekonomi"], "p": ["Freelance Designer", "Desainer grafis", "Biro iklan"], "a": "BAN-PT, FIBAA", "ig": "dkvits"}, {"n": "Manajemen Bisnis", "d": "Dirancang untuk menyiapkan karier di bidang manajemen dan kewirausahaan.", "m": ["Akuntansi", "Matematika"], "p": ["Technopreneur dan sociopreneur", "Manajer pemasaran, SDM, keuangan, atau operasional"], "a": "Unggul (LAMEMBA), FIBAA", "ig": "mb.its"}, {"n": "Bisnis Digital", "d": "Menggabungkan ilmu bisnis dan teknologi digital untuk mencetak lulusan yang adaptif terhadap ekonomi digital, melalui pengalaman langsung, koneksi industri, dan proyek praktis.", "m": ["Matematika", "Akuntansi", "Ekonomi"], "p": ["Analis bisnis digital", "Spesialis pemasaran digital", "Pengusaha bisnis digital"], "a": "Baik (LAMEMBA)", "ig": "mb.its"}, {"n": "Studi Pembangunan", "d": "Mengkaji pembangunan melalui pendekatan multidisiplin, beririsan dengan ekonomi pembangunan serta pembangunan sosial dan kesejahteraan.", "m": ["Sosiologi", "Ekonomi", "Matematika", "Geografi"], "p": ["Praktisi pembangunan dan industri", "Konsultan pembangunan", "Praktisi industri kreatif"], "a": "Baik (BAN-PT), FIBAA", "ig": "its_studipembangunan"}, {"n": "Sains Komunikasi", "d": "Mengembangkan kemampuan komunikasi berbasis teknologi dan data, menggabungkan teori komunikasi, analitik data, dan inovasi teknologi.", "m": ["Matematika", "Bahasa Indonesia"], "p": ["Jurnalis", "Reporter", "Asisten riset"], "a": "Terakreditasi sementara (BAN-PT)", "ig": "its_sainskom"}]}, {"nick": "VOCATION", "abbr": "FV", "name": "Fakultas Vokasi", "prodi": [{"n": "Teknik Infrastruktur Sipil", "d": "Program sarjana terapan yang berfokus pada perencanaan, perancangan, pengelolaan, dan pemeliharaan infrastruktur bangunan sipil, termasuk struktur gedung, material bangunan, dan manajemen konstruksi.", "m": ["Fisika terapan", "Matematika", "Kimia"], "p": ["Konsultan", "Kontraktor", "Officer"], "a": "Unggul (LAM Teknik)", "ig": "its_tsipilvokasi"}, {"n": "Teknologi Rekayasa Konstruksi Bangunan Air", "d": "Menyiapkan tenaga ahli infrastruktur sipil terapan dengan fokus konstruksi bangunan air, seperti bendungan, drainase, dan irigasi.", "m": ["Fisika/IPA", "Matematika"], "p": ["Construction Drafter", "Kontraktor", "Surveyor"], "a": "Baik (BAN-PT)", "ig": "trkba_vokasi_its"}, {"n": "Teknologi Rekayasa Manufaktur", "d": "Program D4 di bidang otomatisasi industri, robotika, dan pengelasan untuk menentukan proses dan kendali manufaktur serta memperbaiki sistem produksi modern.", "m": ["Matematika", "Fisika", "Kimia"], "p": ["Design Engineer", "Production Engineer", "Project Engineer/Manager"], "a": "Baik (BAN-PT)", "ig": "its_dtmi"}, {"n": "Teknologi Rekayasa Konversi Energi", "d": "Mempelajari energi terbarukan, mulai dari prinsip dasar konversi energi, perancangan sistem, proses, dan produk, hingga pemeliharaan komponen.", "m": ["Matematika", "Fisika", "Kimia"], "p": ["Industri otomotif", "Industri bioteknologi", "Industri manufaktur dan otomasi"], "a": "Baik Sekali (LAM Teknik)", "ig": "its_dtmi"}, {"n": "Teknologi Rekayasa Otomasi", "d": "Departemen Teknik Elektro Otomasi menghasilkan lulusan yang mampu menerapkan, menganalisis, dan mengembangkan teknologi otomasi untuk mendukung Industri 4.0.", "m": ["Matematika", "Fisika"], "p": ["Sensor and Actuator Engineer", "System Integrator", "Maintenance Engineer"], "a": "Unggul (LAM Teknik)", "ig": "otomasi.its"}, {"n": "Teknik Kimia Industri", "d": "Program D4 Teknologi Rekayasa Proses Berkelanjutan yang menunjang pengembangan industri berbasis agro, daur ulang, dan sumber daya maritim.", "m": ["Matematika", "Fisika", "Kimia"], "p": ["Industri kimia (pupuk, semen, polimer, migas)", "Industri makanan dan minuman", "Industri farmasi"], "a": "Unggul (LAM Teknik)", "ig": "its_dtki"}, {"n": "Teknik Instrumentasi", "d": "Mempelajari instrumentasi dan kontrol, teknologi terapan, sistem instrumentasi industri, dan sains dasar terapan untuk pengendalian industri.", "m": ["Matematika", "Fisika", "Kimia"], "p": ["Industri minyak dan gas", "Pertamina", "Industri manufaktur"], "a": "Unggul (LAM Teknik)", "ig": "its_teknikinstrumentasi"}, {"n": "Statistika Bisnis", "d": "Berfokus pada aplikasi statistika di dunia bisnis dan industri, menyiapkan ahli statistika terapan untuk industri, bisnis, sosial, dan pemerintahan.", "m": ["Matematika", "Fisika"], "p": ["Data Analyst", "Ahli demografi", "Business Intelligence Analyst"], "a": "Baik (LAMSAMA), FIBAA", "ig": "dsb_its"}, {"n": "Analitika Logistik Terapan", "dept": "Statistika Bisnis", "d": "Berada di bawah Departemen Statistika Bisnis dan berfokus pada analitika data serta pemrograman untuk mengolah data logistik menjadi wawasan bisnis.", "m": ["Matematika", "Fisika"], "p": ["Analis data logistik", "Analis bisnis", "Spesialis rantai pasok"], "a": "Terakreditasi sementara (BAN-PT)", "ig": "analitikalogistik_its"}]}, {"nick": "MEDICS", "abbr": "FKK", "name": "Fakultas Kedokteran dan Kesehatan", "prodi": [{"n": "Kedokteran", "d": "Dibuka pada tahun 2023 untuk mencetak dokter profesional yang memenuhi kebutuhan tenaga dokter dan ikut meningkatkan derajat kesehatan masyarakat Indonesia.", "m": ["Biologi", "Kimia", "Fisika"], "p": ["Dokter", "Manajemen rumah sakit", "Akademisi"], "a": "Baik (LAM-PTKes)", "ig": "kedokteran_its"}, {"n": "Teknologi Kedokteran", "d": "Hadir untuk menjawab kebutuhan alat kedokteran di Indonesia yang masih banyak diimpor, dengan fokus desain alat kesehatan beserta mekanismenya, termasuk pemanfaatan desain 3D.", "m": ["Informatika", "Elektro dasar", "Matematika", "Biologi"], "p": ["Peneliti", "Desainer dan inovator alat kesehatan", "Technopreneur"], "a": "Baik (BAN-PT)", "ig": "its_teknologikedokteran"}]}]</script>
+</section>
 
       <!-- Kuis Jurusan CTA -->
       <section id="kuis" class="max-w-6xl mx-auto px-page-margin py-section border-t border-dark-outline-variant">
@@ -1205,5 +1232,36 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       : (next ? "Berikutnya: " + next.querySelector("h3").textContent.trim() : "Semua tahap sudah selesai. Terima kasih!");
   }
   </script>
-  <script src="theme.js?v=20261212"></script>
+  <script>
+(function(){
+  var dlg=document.getElementById('prodi-modal'), raw=document.getElementById('prodi-data');
+  if(!dlg||!raw) return;
+  var DATA=JSON.parse(raw.textContent);
+  function $(id){return document.getElementById(id)}
+  function fill(ul,arr){ul.innerHTML='';arr.forEach(function(t){var li=document.createElement('li');li.textContent=t;ul.appendChild(li);});}
+  function open(fi,pi){
+    var f=DATA[fi],p=f.prodi[pi];
+    $('pm-fac').textContent=f.nick+' \u00b7 '+f.abbr;
+    $('pm-title').textContent=p.n;
+    var dp=$('pm-dept'); if(p.dept){dp.hidden=false;dp.textContent='Di bawah Departemen '+p.dept;} else dp.hidden=true;
+    $('pm-desc').textContent=p.d;
+    fill($('pm-mapel'),p.m); fill($('pm-prospek'),p.p);
+    $('pm-akr').textContent='Akreditasi: '+p.a;
+    var ig=$('pm-ig'); ig.href='https://www.instagram.com/'+p.ig+'/'; ig.textContent='@'+p.ig;
+    if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open','');
+    document.documentElement.classList.add('pm-lock');
+  }
+  function close(){ if(dlg.close) dlg.close(); else dlg.removeAttribute('open'); }
+  dlg.addEventListener('close',function(){document.documentElement.classList.remove('pm-lock');});
+  document.querySelectorAll('.prodi-btn').forEach(function(b){
+    b.addEventListener('click',function(){open(+b.dataset.f,+b.dataset.p);});
+  });
+  $('pm-close').addEventListener('click',close);
+  var cards=document.querySelectorAll('#fakultas .fac-card');
+  cards.forEach(function(c){c.addEventListener('toggle',function(){ if(c.open) cards.forEach(function(o){ if(o!==c) o.open=false; }); });});
+  document.addEventListener('click',function(ev){ if(dlg.open) return; if(!ev.target.closest('#fakultas .fac-card')) cards.forEach(function(o){o.open=false;}); });
+  dlg.addEventListener('click',function(ev){ if(ev.target===dlg) close(); });
+})();
+</script>
+  <script src="theme.js?v=20261212b"></script>
 </body></html>

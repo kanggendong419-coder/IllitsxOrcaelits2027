@@ -391,3 +391,47 @@ body.intro-open{overflow:hidden}
 .tl-bar .tl-wave{position:absolute;left:0;top:0;right:0;bottom:0;width:auto;height:auto;overflow:hidden;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 28' preserveAspectRatio='none'%3E%3Cpath d='M0 15 C 11 10 11 10 22 15 S 33 20 44 15 V28 H0Z' fill='%232E6C9E'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 28' preserveAspectRatio='none'%3E%3Cpath d='M0 9 C 15 3 15 3 30 9 S 45 15 60 9 V28 H0Z' fill='%235FA8D8'/%3E%3C/svg%3E");background-size:44px 100%,60px 100%;background-repeat:repeat-x;animation:tlWave 3s linear infinite}
 @keyframes tlWave{from{background-position:0 0,0 0}to{background-position:44px 0,-60px 0}}
 @media (prefers-reduced-motion: reduce){.tl-bar .tl-wave{animation:none}}
+
+/* ---------- Get to Know Our Faculty: program studi ---------- */
+.fac-nick{position:absolute;top:14px;right:14px;padding:3px 10px;border-radius:999px;background:var(--ink);color:#E9F29A;font:400 13px/1.3 "Lilita One","Fredoka",sans-serif;letter-spacing:.06em}
+.fac-list li{padding:0 !important;background:none !important;border:0 !important}
+.fac-list li::before{display:none !important}
+.prodi-btn{width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left;padding:8px 8px 8px 12px;border-radius:12px;background:#fff;border:2px solid #cfe3f1;color:var(--ink);font:600 13.5px/1.35 "Poppins",sans-serif;cursor:pointer;transition:background .15s ease,border-color .15s ease,transform .15s ease}
+.prodi-btn .material-symbols-outlined{font-size:18px;color:#2E6C9E;transition:transform .15s ease}
+.prodi-btn:hover,.prodi-btn:focus-visible{background:#E6F4FB;border-color:#2E6C9E;outline:none}
+.prodi-btn:hover .material-symbols-outlined{transform:translateX(3px)}
+html.pm-lock{overflow:hidden}
+.prodi-modal{width:min(640px,calc(100vw - 28px));max-height:calc(100dvh - 40px);padding:0;border:3px solid var(--ink);border-radius:22px;background:var(--paper);color:var(--ink);box-shadow:8px 8px 0 #1E4C77;overflow:auto}
+.prodi-modal::backdrop{background:rgba(6,18,40,.72);backdrop-filter:blur(3px)}
+.prodi-modal[open]{animation:pmIn .28s ease}
+@keyframes pmIn{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+.pm-wave{height:64px;background:#2E6C9E url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 30' preserveAspectRatio='none'%3E%3Cpath d='M0 16 C 15 6 30 6 45 16 S 75 26 90 16 S 120 6 120 16 V30 H0Z' fill='%239CCBE8'/%3E%3Cpath d='M0 22 C 20 14 40 14 60 22 S 100 30 120 22 V30 H0Z' fill='%23FFF8E7'/%3E%3C/svg%3E") bottom/240px 100% repeat-x;animation:pmWave 6s linear infinite}
+@keyframes pmWave{to{background-position:240px 100%}}
+.pm-close{position:absolute;top:12px;right:12px;width:40px;height:40px;display:grid;place-items:center;border-radius:50%;background:var(--paper);border:3px solid var(--ink);color:var(--ink);cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+.pm-close:hover{background:#E9F29A}
+.pm-body{padding:6px 26px 24px}
+.pm-fac{font:400 14px/1.3 "Lilita One","Fredoka",sans-serif;letter-spacing:.06em;color:#2E6C9E;margin:0}
+.pm-title{font:400 clamp(26px,4vw,34px)/1.1 "Lilita One","Fredoka",sans-serif;color:var(--ink);margin:4px 0 0}
+.pm-dept{margin:6px 0 0;font:600 13px/1.4 "Poppins",sans-serif;color:#1E4C77}
+.pm-desc{margin:14px 0 0;font:500 15px/1.65 "Poppins",sans-serif;color:#26384f}
+.pm-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.pm-grid>div{background:#fff;border:2px solid #cfe3f1;border-radius:16px;padding:14px 16px}
+.pm-grid h4{margin:0 0 10px;font:700 13px/1.3 "Poppins",sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#2E6C9E}
+.pm-chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.pm-chips li{padding:4px 11px;border-radius:999px;background:#DDF1FB;border:2px solid #9CCBE8;font:600 13px/1.3 "Poppins",sans-serif}
+.pm-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px}
+.pm-list li{position:relative;padding-left:24px;font:600 13.5px/1.4 "Poppins",sans-serif}
+.pm-list li::before{content:"";position:absolute;left:0;top:.45em;width:15px;height:8px;background:#2E6C9E;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 16'%3E%3Cpath d='M2 10 C 7 3 12 3 15 8 S 23 13 28 6' fill='none' stroke='black' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 16'%3E%3Cpath d='M2 10 C 7 3 12 3 15 8 S 23 13 28 6' fill='none' stroke='black' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.pm-foot{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
+.pm-akr{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:#E9F29A;border:2px solid var(--ink);font:600 13px/1.3 "Poppins",sans-serif}
+.pm-akr .material-symbols-outlined{font-size:18px}
+.pm-ig{font:600 13.5px/1.3 "Poppins",sans-serif;color:#1E4C77;text-decoration:underline}
+@media (max-width:560px){.pm-grid{grid-template-columns:1fr}.pm-body{padding:4px 18px 20px}}
+@media (prefers-reduced-motion:reduce){.pm-wave,.prodi-modal[open]{animation:none}}
+/* daftar prodi turun sebagai panel, baris kartu lain tidak ikut memanjang */
+@media (min-width:521px){
+  .fac-card{position:relative;overflow:visible}
+  .fac-card summary::before{border-radius:17px 17px 0 0}
+  .fac-card[open]{z-index:30;border-radius:20px 20px 0 0}
+  .fac-card[open] .fac-list{position:absolute;left:-3px;right:-3px;top:calc(100% - 6px);padding:12px 14px 16px;background:var(--paper);border:3px solid var(--ink);border-top:0;border-radius:0 0 20px 20px;box-shadow:6px 8px 0 var(--drop);max-height:min(430px,60vh);overflow:auto;overscroll-behavior:contain}
+}
