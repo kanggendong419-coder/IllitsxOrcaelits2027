@@ -1,0 +1,14 @@
+{
+  "hosting": {
+    "site": "orcaelits",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "README.md",
+      ".nojekyll",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "cleanUrls": true
+  }
+}
