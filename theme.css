@@ -313,3 +313,7 @@ main .tl-dot{z-index:2}
 .visit-card .aru-jump{bottom:auto;top:-34px;width:72px;z-index:4}
 .visit-card .aru-jump.leap{animation-name:aruLeapLow}
 .visit-card .splash{bottom:auto;top:-10px}
+
+/* ---------- bintang kecil di sekitar Aru ---------- */
+.hero-stars{position:absolute;inset:-4%;width:108%;height:108%;z-index:15;pointer-events:none;overflow:visible}
+.hero-stars .star-twinkle,#hero-aru-stage .star-twinkle{transform-box:fill-box;transform-origin:center}
