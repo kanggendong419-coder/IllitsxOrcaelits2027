@@ -220,3 +220,24 @@
     setTimeout(close, 4200);
   }
 }
+
+/* ---------- navigasi dropdown ---------- */
+{
+  const btn = document.getElementById("nav-drop-btn");
+  const panel = document.getElementById("nav-drop-panel");
+  if (btn && panel) {
+    const place = () => {
+      const r = btn.getBoundingClientRect();
+      panel.style.top = (r.bottom + 12) + "px";
+      panel.style.right = Math.max(8, window.innerWidth - r.right) + "px";
+    };
+    const open = () => { place(); panel.hidden = false; btn.setAttribute("aria-expanded", "true"); };
+    const close = () => { panel.hidden = true; btn.setAttribute("aria-expanded", "false"); };
+    btn.addEventListener("click", e => { e.stopPropagation(); panel.hidden ? open() : close(); });
+    panel.addEventListener("click", e => { if (e.target.closest("a")) close(); });
+    document.addEventListener("click", e => { if (!panel.hidden && !panel.contains(e.target)) close(); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape" && !panel.hidden) { close(); btn.focus(); } });
+    window.addEventListener("resize", () => { if (!panel.hidden) place(); });
+    window.addEventListener("scroll", () => { if (!panel.hidden) place(); }, { passive: true });
+  }
+}
