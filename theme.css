@@ -386,8 +386,8 @@ body.intro-open{overflow:hidden}
 @media (max-width:640px){#hero-aru-chip.aru-bubble{left:0;top:-2%;width:min(210px,66%);font-size:13.5px;min-height:56px;padding:10px 13px}}
 
 /* ---------- progres kepanitiaan: ombak biru ---------- */
-.tl-bar{height:28px !important;background:#0F2B4F !important;border:2px solid #2E6C9E;border-radius:999px !important}
-.tl-bar i{position:relative;overflow:hidden;background:#9CCBE8 !important;border-radius:999px !important}
-.tl-bar .tl-wave{position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 28' preserveAspectRatio='none'%3E%3Cpath d='M0 10 C 8 4 16 4 24 10 S 40 16 48 10 V28 H0Z' fill='%232E6C9E'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 28' preserveAspectRatio='none'%3E%3Cpath d='M0 17 C 10 23 22 23 32 17 S 54 11 64 17 V28 H0Z' fill='%231E4C77'/%3E%3C/svg%3E");background-size:48px 100%,64px 100%;background-repeat:repeat-x;animation:tlWave 2.6s linear infinite}
-@keyframes tlWave{from{background-position:0 0,0 0}to{background-position:48px 0,-64px 0}}
+.tl-bar{height:28px !important;background:#0F2B4F !important;border:2px solid #2E6C9E;border-radius:999px !important;overflow:hidden}
+.tl-bar i{position:relative;display:block;height:100%;overflow:hidden;background:#BFE3F5 !important;border-radius:999px !important}
+.tl-bar .tl-wave{position:absolute;left:0;top:0;right:0;bottom:0;width:auto;height:auto;overflow:hidden;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 28' preserveAspectRatio='none'%3E%3Cpath d='M0 15 C 11 10 11 10 22 15 S 33 20 44 15 V28 H0Z' fill='%232E6C9E'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 28' preserveAspectRatio='none'%3E%3Cpath d='M0 9 C 15 3 15 3 30 9 S 45 15 60 9 V28 H0Z' fill='%235FA8D8'/%3E%3C/svg%3E");background-size:44px 100%,60px 100%;background-repeat:repeat-x;animation:tlWave 3s linear infinite}
+@keyframes tlWave{from{background-position:0 0,0 0}to{background-position:44px 0,-60px 0}}
 @media (prefers-reduced-motion: reduce){.tl-bar .tl-wave{animation:none}}
