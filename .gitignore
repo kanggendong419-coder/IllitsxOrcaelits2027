@@ -2,3 +2,8 @@
 
 .firebase/
 firebase-debug.log
+
+# file lokal AI tools
+.agents/
+.claude/
+skills-lock.json
