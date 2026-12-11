@@ -200,3 +200,23 @@
     upd();
   }
 }
+
+/* ---------- intro sebelum masuk website ---------- */
+{
+  const intro = document.getElementById("intro");
+  if (intro) {
+    document.body.classList.add("intro-open");
+    let closed = false;
+    const close = () => {
+      if (closed) return; closed = true;
+      intro.classList.add("hide");
+      document.body.classList.remove("intro-open");
+      setTimeout(() => intro.remove(), 700);
+    };
+    const btn = document.getElementById("intro-btn");
+    if (btn) btn.addEventListener("click", close);
+    intro.addEventListener("click", e => { if (e.target === intro) close(); });
+    document.addEventListener("keydown", e => { if (e.key === "Escape" || e.key === "Enter") close(); });
+    setTimeout(close, 4200);
+  }
+}

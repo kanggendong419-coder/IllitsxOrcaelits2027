@@ -195,6 +195,22 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
   <link rel="stylesheet" href="theme.css">
 </head>
 <body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+  <!-- Intro sebelum masuk website -->
+  <div id="intro" class="intro" role="dialog" aria-label="Selamat datang di website ORCAELITS">
+    <div class="intro-inner">
+      <img src="img/logo.png" alt="Logo ORCAELITS" class="intro-logo">
+      <img src="img/wordmark-orcaelits.png" alt="ORCAELITS" class="intro-word">
+      <div class="intro-aru" role="img" aria-label="Aru melambaikan tangan">
+        <img src="img/aru-lambai-tangan.png" alt="" class="ia-arm">
+        <img src="img/aru-lambai-badan.png" alt="" class="ia-body">
+      </div>
+      <p class="intro-hi">Halo! Selamat datang di ILITS x ORCAELITS 2027</p>
+      <button type="button" class="intro-btn" id="intro-btn">Masuk</button>
+    </div>
+    <div class="intro-waves" aria-hidden="true">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path class="iw1" d="M0 60 C 180 10 360 10 540 60 S 900 110 1080 60 S 1300 10 1440 50 V120 H0Z" fill="#1E4C77"/><path class="iw2" d="M0 80 C 200 40 400 40 600 80 S 1000 120 1200 80 S 1380 50 1440 70 V120 H0Z" fill="#2E6C9E"/></svg>
+    </div>
+  </div>
   <div id="top" class="min-h-[1024px] flex flex-col overflow-x-hidden relative" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
     <!-- Subtle cosmic-ocean background pattern -->
@@ -285,8 +301,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               <div id="hero-aru-stage" class="relative w-full max-w-md aspect-square flex items-center justify-center cursor-pointer group" title="Klik Aru untuk ganti ekspresi!">
                 <!-- Concentric orbital rings inspired by ORCAELITS posters -->
                 <svg aria-hidden="true" class="absolute inset-0 w-full h-full" viewBox="0 0 400 400" fill="none">
-                  <circle cx="200" cy="200" r="180" stroke="#26447A" stroke-width="1" stroke-dasharray="6 6" class="orbit-spin"></circle>
-                  <circle cx="200" cy="200" r="142" stroke="#2CE5FF" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="14 8" class="orbit-spin-rev"></circle>
+                  <circle cx="200" cy="200" r="180" stroke="#26447A" stroke-width="1.5" class="orbit-spin"></circle>
+                  <circle cx="200" cy="200" r="142" stroke="#2CE5FF" stroke-opacity="0.25" stroke-width="1.5" class="orbit-spin-rev"></circle>
                   
                 </svg>
 
@@ -336,8 +352,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <!-- Pita teks berjalan -->
       <div class="tape-wrap" aria-label="ILITS x ORCAELITS 2027: Visit Sekolah, Kuis Pilih Jurusan, 4–29 Januari 2027">
-        <div class="tape tape-a" aria-hidden="true"><span>Visit Sekolah</span><span>Kuis Pilih Jurusan</span><span>ILITS x ORCAELITS 2027</span><span>4–29 Januari 2027</span><span>Dari Samarinda untuk ITS</span><span>Visit Sekolah</span><span>Kuis Pilih Jurusan</span><span>ILITS x ORCAELITS 2027</span><span>4–29 Januari 2027</span><span>Dari Samarinda untuk ITS</span></div>
-        <div class="tape tape-b" aria-hidden="true"><span>Visit Sekolah</span><span>Kuis Pilih Jurusan</span><span>ILITS x ORCAELITS 2027</span><span>4–29 Januari 2027</span><span>Dari Samarinda untuk ITS</span><span>Visit Sekolah</span><span>Kuis Pilih Jurusan</span><span>ILITS x ORCAELITS 2027</span><span>4–29 Januari 2027</span><span>Dari Samarinda untuk ITS</span></div>
+        <div class="tape tape-a" aria-hidden="true"><span>Visit Sekolah</span><span>Kuis Pilih Jurusan</span><span>ILITS x ORCAELITS 2027</span><span>4–29 Januari 2027</span><span>Dari Samarinda untuk ITS</span><span>Visit Sekolah</span><span>Kuis Pilih Jurusan</span><span>ILITS x ORCAELITS 2027</span><span>4–29 Januari 2027</span><span>Dari Samarinda untuk ITS</span><span>Visit Sekolah</span><span>Kuis Pilih Jurusan</span><span>ILITS x ORCAELITS 2027</span><span>4–29 Januari 2027</span><span>Dari Samarinda untuk ITS</span><span>Visit Sekolah</span><span>Kuis Pilih Jurusan</span><span>ILITS x ORCAELITS 2027</span><span>4–29 Januari 2027</span><span>Dari Samarinda untuk ITS</span><span>Visit Sekolah</span><span>Kuis Pilih Jurusan</span><span>ILITS x ORCAELITS 2027</span><span>4–29 Januari 2027</span><span>Dari Samarinda untuk ITS</span><span>Visit Sekolah</span><span>Kuis Pilih Jurusan</span><span>ILITS x ORCAELITS 2027</span><span>4–29 Januari 2027</span><span>Dari Samarinda untuk ITS</span><span>Visit Sekolah</span><span>Kuis Pilih Jurusan</span><span>ILITS x ORCAELITS 2027</span><span>4–29 Januari 2027</span><span>Dari Samarinda untuk ITS</span><span>Visit Sekolah</span><span>Kuis Pilih Jurusan</span><span>ILITS x ORCAELITS 2027</span><span>4–29 Januari 2027</span><span>Dari Samarinda untuk ITS</span></div>
+        <div class="tape tape-b" aria-hidden="true"><span>Visit Sekolah</span><span>Kuis Pilih Jurusan</span><span>ILITS x ORCAELITS 2027</span><span>4–29 Januari 2027</span><span>Dari Samarinda untuk ITS</span><span>Visit Sekolah</span><span>Kuis Pilih Jurusan</span><span>ILITS x ORCAELITS 2027</span><span>4–29 Januari 2027</span><span>Dari Samarinda untuk ITS</span><span>Visit Sekolah</span><span>Kuis Pilih Jurusan</span><span>ILITS x ORCAELITS 2027</span><span>4–29 Januari 2027</span><span>Dari Samarinda untuk ITS</span><span>Visit Sekolah</span><span>Kuis Pilih Jurusan</span><span>ILITS x ORCAELITS 2027</span><span>4–29 Januari 2027</span><span>Dari Samarinda untuk ITS</span><span>Visit Sekolah</span><span>Kuis Pilih Jurusan</span><span>ILITS x ORCAELITS 2027</span><span>4–29 Januari 2027</span><span>Dari Samarinda untuk ITS</span><span>Visit Sekolah</span><span>Kuis Pilih Jurusan</span><span>ILITS x ORCAELITS 2027</span><span>4–29 Januari 2027</span><span>Dari Samarinda untuk ITS</span><span>Visit Sekolah</span><span>Kuis Pilih Jurusan</span><span>ILITS x ORCAELITS 2027</span><span>4–29 Januari 2027</span><span>Dari Samarinda untuk ITS</span><span>Visit Sekolah</span><span>Kuis Pilih Jurusan</span><span>ILITS x ORCAELITS 2027</span><span>4–29 Januari 2027</span><span>Dari Samarinda untuk ITS</span></div>
       </div>
       <div class="wave-sep flip" aria-hidden="true"><img class="aru-jump" src="img/aru-tertawa.png" alt="" aria-hidden="true" style="left:70%" ><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0 40 C 120 0 240 0 360 40 S 600 80 720 40 S 960 0 1080 40 S 1320 80 1440 40 V80 H0Z" fill="#2E6C9E"/></svg></div>
 
@@ -493,14 +509,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                   ILITS x Orcaelits 2027
                 </h2>
                 <p data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant text-pretty">
-                  Selama masa Visit, tim kami datang ke SMA/SMK di Samarinda. Isinya bukan cuma presentasi, tapi juga ngobrol santai dan kuis jurusan.
+                  Selama masa Visit, tim ILITS x ORCAELITS 2027 mengunjungi SMA/SMK di Samarinda. Kegiatan tidak hanya berupa presentasi, tetapi juga diskusi interaktif dan kuis jurusan.
                 </p>
               </div>
 
               <div class="p-gutter-lg rounded-lg bg-dark-surface-container border border-dark-outline-variant flex items-center gap-gutter-md">
                 <img src="img/aru-tertawa.png" alt="Aru tersenyum senang" class="w-24 h-20 object-contain shrink-0">
                 <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
-                  Semua sesi dibuat santai supaya siswa bisa bebas nanya soal jurusan dan kehidupan di Surabaya.
+                  Seluruh sesi dikemas secara interaktif agar siswa dapat bertanya dengan leluasa mengenai jurusan dan kehidupan perkuliahan di Surabaya.
                 </p>
               </div>
             </div>
@@ -512,11 +528,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 </div>
                 <div class="flex-1 flex flex-col gap-gutter-xs">
                   <div class="flex items-center justify-between gap-gutter-sm">
-                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Visit sekolah</h3>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Visit Sekolah</h3>
                     <span class="material-symbols-outlined text-dark-primary" aria-hidden="true">school</span>
                   </div>
                   <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
-                    Sosialisasi ITS ke kelas 11 dan 12: fakultas, prodi, jalur masuk, dan biaya kuliah.
+                    Sosialisasi ITS kepada siswa kelas 11 dan 12 mengenai fakultas, program studi, jalur masuk, dan biaya kuliah.
                   </p>
                 </div>
               </article>
@@ -527,11 +543,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 </div>
                 <div class="flex-1 flex flex-col gap-gutter-xs">
                   <div class="flex items-center justify-between gap-gutter-sm">
-                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Kuis jurusan</h3>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Kuis Jurusan</h3>
                     <span class="material-symbols-outlined text-dark-primary" aria-hidden="true">quiz</span>
                   </div>
                   <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
-                    Kuis online singkat yang nyocokin minat kamu dengan prodi yang ada di ITS.
+                    Kuis daring singkat untuk mencocokkan minat siswa dengan program studi yang tersedia di ITS.
                   </p>
                 </div>
               </article>
@@ -542,11 +558,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 </div>
                 <div class="flex-1 flex flex-col gap-gutter-xs">
                   <div class="flex items-center justify-between gap-gutter-sm">
-                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Sesi tanya jawab</h3>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-dark-on-surface">Sesi Tanya Jawab</h3>
                     <span class="material-symbols-outlined text-dark-primary" aria-hidden="true">forum</span>
                   </div>
                   <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty">
-                    Tanya apa aja ke mahasiswa ITS asal Samarinda, dari tips SNBT sampai hidup ngekos di Surabaya.
+                    Kesempatan bertanya langsung kepada mahasiswa ITS asal Samarinda, mulai dari tips persiapan SNBT hingga kehidupan sebagai mahasiswa rantau di Surabaya.
                   </p>
                 </div>
               </article>
