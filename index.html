@@ -2,6 +2,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ORCAELITS x ILITS 2027 — Mengenal ITS dari Samarinda</title>
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <meta name="claude:search" content="Website forum daerah mahasiswa ITS asal Samarinda untuk kegiatan ILITS 2027. Berisi profil forda, rangkaian Visit sekolah, enam divisi kepanitiaan, timeline, tautan kuis jurusan, dan tautan ke halaman maskot. Tampilan gelap navy dan cyan dengan maskot pesut biru, mirip landing page acara kampus.">
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
@@ -76,9 +78,9 @@ globalThis.tailwind.config = {
       fontFamily: {
         'display': ['"Fredoka"', 'sans-serif'],
         'headline': ['"Fredoka"', 'sans-serif'],
-        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
-        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
-        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
       },
       fontSize: {
         'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '700' }],
@@ -110,7 +112,7 @@ globalThis.tailwind.config = {
 };
 if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 </script>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=Poppins:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <style>
     .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
@@ -342,9 +344,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                 <img id="hero-aru-img" src="img/aru-melambai.png" alt="Aru, maskot ILITS x Orcaelits, pesut biru muda yang melambai" class="relative z-10 w-64 h-64 md:w-72 md:h-72 object-contain drop-shadow-xl aru-float transition-transform duration-state-change group-hover:scale-105">
 
                 <!-- Floating mascot intro chip -->
-                <button id="hero-aru-chip" type="button" class="aru-chip absolute bottom-4 left-1/2 -translate-x-1/2 z-20 flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-dark-surface-container border border-dark-outline-variant shadow-lg whitespace-nowrap hover:border-dark-primary transition-colors duration-state-change">
-                  <img id="hero-aru-face" src="img/aru-wajah-melambai.png" alt="" aria-hidden="true" class="aru-face shrink-0">
-                  <span id="hero-aru-text" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface" aria-live="polite">Halo! Klik Aru untuk menyapa.</span><span class="aru-caret" aria-hidden="true"></span>
+                <button id="hero-aru-chip" type="button" class="aru-bubble">
+                                    <span id="hero-aru-text" aria-live="polite">Halo! Klik Aru untuk menyapa.</span><span class="aru-caret" aria-hidden="true"></span>
                 </button>
               </div>
             </div>
@@ -715,7 +716,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </p>
               <div class="tl-progress" aria-live="polite">
                 <div class="tl-progress-head"><span>Progres kepanitiaan</span><b id="tlCount">5/11</b></div>
-                <div class="tl-bar"><i id="tlBar" style="width:45%"></i></div>
+                <div class="tl-bar"><i id="tlBar" style="width:45%"><span class="tl-wave"></span></i></div>
                 <p id="tlNow">Sekarang: Pencerdasan staff, Persiapan Visit</p>
               </div>
             </div>
@@ -1083,8 +1084,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         var showPose = function (idx) {
           heroIdx = idx;
           heroImg.src = heroPoses[heroIdx].img;
-          if (heroFace) heroFace.src = heroPoses[heroIdx].face;
-          heroImg.classList.remove('aru-pop'); void heroImg.offsetWidth; heroImg.classList.add('aru-pop');
+                    heroImg.classList.remove('aru-pop'); void heroImg.offsetWidth; heroImg.classList.add('aru-pop');
           typeText(heroPoses[heroIdx].text);
         };
         var scheduleAuto = function () {
@@ -1162,7 +1162,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     .tl-peak .tl-tag{background:rgba(44,229,255,.14);color:#2CE5FF}
     .tl-progress{padding:16px;border-radius:16px;background:#081C3E;border:1px solid #26447A;display:grid;gap:10px}
     .tl-progress-head{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;color:#B8C7E8}
-    .tl-progress-head b{font-size:20px;color:#4ADE80;font-variant-numeric:tabular-nums}
+    .tl-progress-head b{font-size:20px;color:#9CCBE8;font-variant-numeric:tabular-nums}
     .tl-bar{height:10px;border-radius:999px;background:#18366B;overflow:hidden}
     .tl-bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#22C55E,#FFD147);transition:width .8s ease}
     .tl-progress p{margin:0;font-size:14px;color:#F2F6FF}
