@@ -1,14 +1,18 @@
 {
   "hosting": {
     "site": "orcaelits",
-    "public": ".",
-    "ignore": [
-      "firebase.json",
-      "README.md",
-      ".nojekyll",
-      "**/.*",
-      "**/node_modules/**"
+    "public": "public",
+    "ignore": ["**/.*", "**/README.md", "**/node_modules/**"],
+    "cleanUrls": true,
+    "trailingSlash": false,
+    "redirects": [
+      { "source": "/landingpage", "destination": "/", "type": 301 },
+      { "source": "/landingpage/index.html", "destination": "/", "type": 301 },
+      { "source": "/index.html", "destination": "/", "type": 301 },
+      { "source": "/aru.html", "destination": "/aru", "type": 301 }
     ],
-    "cleanUrls": true
+    "rewrites": [
+      { "source": "/", "destination": "/landingpage/index.html" }
+    ]
   }
 }
